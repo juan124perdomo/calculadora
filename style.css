@@ -1,0 +1,75 @@
+/* style.css - Estilos para la calculadora
+   - Centrado en la pantalla, aspecto moderno y esquema de colores personalizado.
+*/
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+body{
+    /* Centra la calculadora en la pantalla y ocupa la altura completa */
+    display: grid;
+    place-items: center;
+    height: 100vh;
+    background-color: rgba(13, 13, 13, 0.922);
+
+}
+/* Contenedor principal de la calculadora: usa grid de 4 columnas */
+.caculadora{
+    width: 350px;
+    max-width: 100%;
+    
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    color: #FFF;
+    padding: 1.5rem;
+    background-color: rgb(84, 9, 170);
+    border:rgb(131, 22, 255) solid 1px ;
+    box-shadow:  0px 0px 10px 5px rgb(131, 22, 255);
+    border-radius:  1.5rem;
+}
+
+/* Pantalla donde se muestran los números y resultados */
+.pantalla{
+    grid-column: 1/5; /* Ocupa todas las columnas */
+    background-color: #090c31;
+    padding: 1.5rem;
+    border-radius: 1.5rem;
+    font-size: 2rem;
+    text-align: end; /* Alinea el texto a la derecha */
+    font-weight: bold;
+}
+
+/* Estilos comunes para botones */
+.btn{
+    color: white;
+    border: none;
+    padding: 1.5rem .5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 1rem;
+    cursor: pointer;
+    background-color: #021257;
+}
+
+.btn:hover{
+    /* Efecto al pasar el ratón */
+    background-color: #051c7a;
+
+}
+
+/* Botón '0' ocupa dos columnas */
+#cero{
+    grid-column: span 2;
+    background-color: rgb(235, 72, 13);
+}
+
+/* Botón '=' ocupa dos filas en la rejilla */
+#igual{
+    grid-row: span 2;
+    background-color: rgb(235, 72, 13);
+}

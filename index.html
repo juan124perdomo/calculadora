@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Metadatos básicos para el navegador -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Enlace a la hoja de estilos CSS para dar formato visual a la calculadora -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- El elemento <main> actúa como el contenedor principal de la calculadora. -->
+    <!-- La clase "caculadora" se usará en CSS para estilizar este contenedor. -->
+    <main class="caculadora">
+        <!-- Esta es la pantalla de la calculadora. Muestra el valor inicial "0". -->
+        <!-- La clase "pantalla" se usará en CSS para darle un estilo específico. -->
+        <div class="pantalla">0</div>
+
+        <!-- A continuación se definen todos los botones de la calculadora. -->
+        <!-- La clase "btn" es común a todos para un estilo base. -->
+        <!-- Algunos botones tienen un "id" para ser identificados de forma única en JavaScript. -->
+
+        <!-- Botón de 'Clear' (Limpiar) para reiniciar la calculadora. -->
+        <button class="btn" id="C">C</button>
+        <!-- Botón para borrar el último dígito o carácter ingresado. -->
+        <button class="btn" id="borrar">←</button>
+        <!-- Botón para el operador de división. -->
+        <button class="btn" id="dividir">/</button>
+        <!-- Botón para el operador de multiplicación. -->
+        <button class="btn">X</button>
+        <!-- Botones numéricos del 7 al 9. -->
+        <button class="btn" >7</button>
+        <button class="btn" >8</button>
+        <button class="btn" >9</button>
+        <!-- Botón para el operador de resta. -->
+        <button class="btn" id="restar">-</button>
+        <!-- Botones numéricos del 4 al 6. -->
+        <button class="btn" >4</button>
+        <button class="btn" >5</button>
+        <button class="btn" >6</button>
+        <!-- Botón para el operador de suma. -->
+        <button class="btn" id="sumar" >+</button>
+        <!-- Botones numéricos del 1 al 3. -->
+        <button class="btn" >1</button>
+        <button class="btn" >2</button>
+        <button class="btn" >3</button>
+        <!-- Botón de igual, para ejecutar el cálculo. -->
+        <button class="btn" id="igual">=</button>
+        <!-- Botón para el número 0. -->
+        <button class="btn" id="cero">0</button>
+        <!-- Botón para el punto decimal. -->
+        <button class="btn">.</button>
+        
+        <!-- NOTA: Esta etiqueta de cierre </div> parece estar de más y podría causar problemas de renderizado. -->
+        <!-- Usualmente, los botones estarían dentro de su propio contenedor <div> para agruparlos. -->
+        </div> 
+    </main>
+    <!-- Se enlaza el archivo JavaScript que contendrá toda la lógica funcional de la calculadora. -->
+    <script src="index.js"></script>
+</body>
+</html>
